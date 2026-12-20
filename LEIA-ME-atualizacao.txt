@@ -1,0 +1,14 @@
+ATUALIZAÇÃO DA VITRINE DE PROJETOS
+
+1. Substitua projetos.js, estilo.css e responsivo.css pelos arquivos deste pacote.
+2. Mantenha index.html como está: ele já importa esses arquivos.
+3. Crie img/projetos/ e as subpastas indicadas em projetos.js.
+4. Adicione as capturas usando exatamente os nomes indicados no JavaScript.
+
+PADRÕES RECOMENDADOS
+- Sistemas web: 1600 x 1000 px (16:10), PNG ou WebP.
+- Aplicativos: 1080 x 1920 px (9:16), PNG ou WebP.
+- As imagens são exibidas inteiras (object-fit: contain), sem cortar informações.
+- Se uma imagem ainda não existir, o card mostra um aviso com o caminho esperado.
+
+Confirme as descrições e tecnologias antes de publicar, especialmente as informações do projeto de turismo.
