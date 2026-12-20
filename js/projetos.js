@@ -70,8 +70,7 @@ const projetos = [
     tecnologias: ["Node.js", "Express", "EJS", "PostgreSQL", "Nodemailer", "Quill.js"],
     galeria: [
       { url: "img/projetos/bev/inicio.png", legenda: "Página inicial" },
-      { url: "img/projetos/bev/pilares.png", legenda: "Apresentação dos pilares" },
-      { url: "img/projetos/bev/painel-admin.png", legenda: "Painel administrativo" }
+      { url: "img/projetos/bev/pilares.png", legenda: "Apresentação dos pilares" }
     ],
     link: "https://bevadvocacia.com.br/",
     tipoLink: "web",
